@@ -1,0 +1,7 @@
+# File extensions
+*.sav
+*.elf
+*.gba
+
+# Directories
+build

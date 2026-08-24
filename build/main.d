@@ -27,7 +27,14 @@ main.o: /home/diego/proyectos-en-butano/stupid_apples/src/main.cpp \
  /home/diego/butano/butano/include/bn_memory_alias.h \
  /home/diego/butano/butano/include/bn_string_view.h \
  /home/diego/butano/butano/include/bn_vblank_callback_type.h \
- /home/diego/butano/butano/include/bn_core_update_callback_type.h
+ /home/diego/butano/butano/include/bn_core_update_callback_type.h \
+ /home/diego/butano/butano/include/bn_log.h \
+ /home/diego/butano/butano/include/bn_config_log.h \
+ /home/diego/butano/butano/include/bn_log_backend.h \
+ /home/diego/butano/butano/include/bn_keypad.h \
+ /home/diego/proyectos-en-butano/stupid_apples/src/stupid_engine/stupid_scenes.h \
+ /home/diego/proyectos-en-butano/stupid_apples/src/stupid_engine/stupid_objects.h \
+ /home/diego/proyectos-en-butano/stupid_apples/src/stupid_engine/stupid_scene_handler.h
 /home/diego/butano/butano/include/bn_core.h:
 /home/diego/butano/butano/include/bn_span.h:
 /home/diego/butano/butano/include/bn_array.h:
@@ -57,3 +64,10 @@ main.o: /home/diego/proyectos-en-butano/stupid_apples/src/main.cpp \
 /home/diego/butano/butano/include/bn_string_view.h:
 /home/diego/butano/butano/include/bn_vblank_callback_type.h:
 /home/diego/butano/butano/include/bn_core_update_callback_type.h:
+/home/diego/butano/butano/include/bn_log.h:
+/home/diego/butano/butano/include/bn_config_log.h:
+/home/diego/butano/butano/include/bn_log_backend.h:
+/home/diego/butano/butano/include/bn_keypad.h:
+/home/diego/proyectos-en-butano/stupid_apples/src/stupid_engine/stupid_scenes.h:
+/home/diego/proyectos-en-butano/stupid_apples/src/stupid_engine/stupid_objects.h:
+/home/diego/proyectos-en-butano/stupid_apples/src/stupid_engine/stupid_scene_handler.h:
