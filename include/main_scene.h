@@ -1,0 +1,25 @@
+#pragma once
+
+#include "stupid_engine/stupid_scenes.h"
+
+#include <bn_regular_bg_ptr.h>
+
+#include "bn_regular_bg_items_bg_1.h"
+
+#include "apple.h"
+#include "basket.h"
+
+class main_scene : public stupid::scene {
+    private:
+    int score = 0; // The amount of apples the player has colected successfully.
+
+    bn::regular_bg_ptr bg = bn::regular_bg_items::bg_1.create_bg(0, 0);
+
+    Apple apple;
+    Basket basket;
+
+    public:
+    void init();
+    void update();
+    void unload();;
+};

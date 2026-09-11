@@ -1,5 +1,5 @@
-#include "stupid_scene_handler.h"
-#include "stupid_scenes.h"
+#include "stupid_engine/stupid_scene_handler.h"
+#include "stupid_engine/stupid_scenes.h"
 
 namespace stupid {
 
