@@ -8,6 +8,7 @@
 
 #include "apple.h"
 #include "basket.h"
+#include "three_digit_display.h"
 
 class main_scene : public stupid::scene {
     private:
@@ -17,6 +18,7 @@ class main_scene : public stupid::scene {
 
     Apple apple;
     Basket basket;
+    three_digit_display score_display;
 
     public:
     void init();

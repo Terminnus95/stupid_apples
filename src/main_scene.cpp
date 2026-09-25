@@ -8,6 +8,7 @@
 
 void main_scene::init() {
     apple.init();
+    score_display.init();
 }
 
 void main_scene::update() {
@@ -15,7 +16,7 @@ void main_scene::update() {
     // Apple-Basket collision
     if ((bn::abs(apple.get_x() - basket.get_x()) <= 20) && ((apple.get_y() > 50) && (apple.get_y() < 60))) {
         score++;
-        BN_LOG("yay u did it!. Score: ", score);
+        score_display.set_display(score);
         apple.return_to_top();
     }
 
@@ -24,8 +25,8 @@ void main_scene::update() {
 
     // Lose condition
     if (apple.get_y() > 100) {
-        BN_LOG("You lost :(");
         score = 0;
+        score_display.set_display(score);
         apple.return_to_top();
     }
 }
