@@ -12,6 +12,8 @@
 
 class main_scene : public stupid::scene {
     private:
+    const bn::fixed FADE_SPEED = 0.075; // The speed at which the fade dissapears
+
     int score = 0; // The amount of apples the player has colected successfully.
 
     bn::regular_bg_ptr bg = bn::regular_bg_items::bg_1.create_bg(0, 0);
@@ -23,5 +25,5 @@ class main_scene : public stupid::scene {
     public:
     void init();
     void update();
-    void unload();;
+    void unload();
 };

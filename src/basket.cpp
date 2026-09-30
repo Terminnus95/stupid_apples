@@ -9,7 +9,10 @@ bn::fixed Basket::get_x() {
     return sprite.x();
 }
 
-void Basket::init() {};
+void Basket::init() {
+    sprite.set_blending_enabled(true);
+};
+
 void Basket::update() {
 
     // Movement

@@ -14,6 +14,7 @@ bn::fixed Apple::get_y() {
 }
 
 void Apple::init() {
+    sprite.set_blending_enabled(true);
     random.set_seed(1287372597);
 };
 
