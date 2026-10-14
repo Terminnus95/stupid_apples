@@ -5,6 +5,7 @@
 #include <bn_regular_bg_ptr.h>
 
 #include "bn_regular_bg_items_bg_1.h"
+#include "bn_sprite_items_gameover.h"
 
 #include "apple.h"
 #include "basket.h"
@@ -12,11 +13,15 @@
 
 class main_scene : public stupid::scene {
     private:
+
     const bn::fixed FADE_SPEED = 0.075; // The speed at which the fade dissapears
 
     int score = 0; // The amount of apples the player has colected successfully.
 
+    bool game_finished = false; // Flag that shows if the player has lost or not
+
     bn::regular_bg_ptr bg = bn::regular_bg_items::bg_1.create_bg(0, 0);
+    bn::sprite_ptr gameover = bn::sprite_items::gameover.create_sprite(0, 0);
 
     Apple apple;
     Basket basket;

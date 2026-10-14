@@ -14,11 +14,6 @@ int three_digit_display::get_hundreds(int num) {
 
 void three_digit_display::init() {
     digit_01.set_blending_enabled(true);
-
-    digit_02.set_visible(false);
-    digit_03.set_visible(false);
-    digit_plus.set_visible(false);
-
     digit_plus.set_item(bn::sprite_items::charset, 10);
 }
 

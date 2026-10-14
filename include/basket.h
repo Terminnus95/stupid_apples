@@ -17,5 +17,7 @@ class Basket: public stupid::object {
     void update();
     void unload();
 
+    void reset(); // sets the sprite's position to 0, 0
+
     bn::fixed get_x(); // Returns this instance's X position.
 };

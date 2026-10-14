@@ -11,6 +11,7 @@ bn::fixed Basket::get_x() {
 
 void Basket::init() {
     sprite.set_blending_enabled(true);
+    sprite.set_x(0);
 };
 
 void Basket::update() {

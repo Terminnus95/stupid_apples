@@ -1,8 +1,16 @@
 #include "apple.h"
 
+#include <bn_log.h>
+
+#include "global.h"
+
 void Apple::return_to_top() {
-    sprite.set_x(random.get_int(-120, 120));
+    sprite.set_x(global::data.random.get_int(-120, 120));
     sprite.set_y(-140);
+}
+
+void Apple::speed_up() {
+    speed += SPEED_MODIFIER;
 }
 
 bn::fixed Apple::get_x() {
@@ -15,12 +23,12 @@ bn::fixed Apple::get_y() {
 
 void Apple::init() {
     sprite.set_blending_enabled(true);
-    random.set_seed(1287372597);
+    speed = BASE_SPEED;
+    return_to_top();
 };
 
 void Apple::update() {
-    // Move sprite.
-    sprite.set_y(sprite.y() + SPEED);
+    sprite.set_y(sprite.y() + speed); // Move sprite
 };
 
 void Apple::unload() {};
