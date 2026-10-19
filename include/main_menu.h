@@ -5,7 +5,7 @@
 #include <bn_regular_bg_ptr.h>
 #include <bn_fixed.h>
 
-#include "bn_regular_bg_items_bg_1.h"
+#include "bn_regular_bg_items_bg.h"
 #include "bn_regular_bg_items_title.h"
 
 class main_menu: public stupid::scene {
@@ -18,7 +18,7 @@ class main_menu: public stupid::scene {
 
     const bn::fixed FADE_SPEED = 0.05;
 
-    bn::regular_bg_ptr bg = bn::regular_bg_items::bg_1.create_bg(0, 0);
+    bn::regular_bg_ptr bg = bn::regular_bg_items::bg.create_bg(0, 0);
     bn::regular_bg_ptr title = bn::regular_bg_items::title.create_bg(0, 0);
 
     public:
