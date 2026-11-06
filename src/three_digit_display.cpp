@@ -18,7 +18,6 @@ void three_digit_display::init() {
 }
 
 void three_digit_display::update() {}
-void three_digit_display::unload() {}
 
 void three_digit_display::set_display(int value) {
 
@@ -50,7 +49,6 @@ void three_digit_display::set_display(int value) {
         }
 
         return;
-
     // For 3 digit numbers
     } else if (value < 1000) {
         
@@ -82,4 +80,11 @@ void three_digit_display::set_display(int value) {
         digit_03.set_item(bn::sprite_items::charset, 9);
 
     }
+}
+
+void three_digit_display::unload() {
+    digit_01.set_visible(false);
+    digit_02.set_visible(false);
+    digit_03.set_visible(false);
+    digit_plus.set_visible(false);
 }

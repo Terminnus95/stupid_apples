@@ -7,6 +7,7 @@
 #include <bn_keypad.h>
 
 #include "global.h"
+#include "save_manager.h"
 
 #include "bn_sound_items.h"
 
@@ -20,6 +21,7 @@ void main_scene::init() {
     score = 0; // Reset score
 
     game_finished = false; // Reset game state
+    hiscore_beaten = false; // Reset hiscore
 
     bg.set_item(bn::regular_bg_items::bg, global::data.selected_bg); // set bg to the selected background
 
@@ -54,10 +56,19 @@ void main_scene::update() {
 
         // Speed up the apple every 15 points
         if ((score % 15) == 0) {
-            bn::sound_items::speed_up.play();
             apple.speed_up();
+        }
+
+        // Play SFX after beating the last highcore
+        if ((save_manager::get_hiscore() < score) && !(hiscore_beaten)) {
+            hiscore_beaten = true;
+            bn::sound_items::victory.play();
         } else {
-            bn::sound_items::pickup.play(); // Play normal pickup sound effect
+            if ((score % 15) == 0) {
+                bn::sound_items::speed_up.play(); // Play speed up dance effect
+            } else {
+                bn::sound_items::pickup.play(); // Play normal pickup sound effect
+            }
         }
 
         apple.return_to_top();
@@ -71,6 +82,11 @@ void main_scene::update() {
         bn::sound_items::lose.play();
         gameover.set_visible(true);
         game_finished = true; // Change to the "Game Over" state
+
+        // Save hiscore
+        if (hiscore_beaten) {
+            save_manager::set_hiscore(score);
+        }
     }
 }
 

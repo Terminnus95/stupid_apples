@@ -7,8 +7,10 @@
 
 #include "stupid_engine/stupid_scene_handler.h"
 #include "global.h"
+#include "save_manager.h"
 
 #include "main_scene.h"
+
 #include "bn_sound_items.h"
 
 void main_menu::init() {
@@ -17,6 +19,9 @@ void main_menu::init() {
     bn::blending::set_black_fade_color();
     bg.set_blending_enabled(true);
     title.set_blending_enabled(true);
+
+    hiscore_display.init();
+    hiscore_display.set_display(save_manager::get_hiscore());
 }
 
 void main_menu::update() {
@@ -31,6 +36,8 @@ void main_menu::update() {
 
     if (bn::keypad::start_pressed()) {
         bn::sound_items::start.play();
+
+        hiscore_display.unload();
 
         global::data.random.set_seed(timer); // Set randomness seed based on the timer
 

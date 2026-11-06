@@ -19,6 +19,7 @@ class main_scene : public stupid::scene {
     int score = 0; // The amount of apples the player has colected successfully.
 
     bool game_finished = false; // Flag that shows if the player has lost or not
+    bool hiscore_beaten = false; // Flag that shows if the the last hiscore has been beaten already
 
     bn::regular_bg_ptr bg = bn::regular_bg_items::bg.create_bg(0, 0);
     bn::sprite_ptr gameover = bn::sprite_items::gameover.create_sprite(0, 0);
